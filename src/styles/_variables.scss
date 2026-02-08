@@ -1,0 +1,21 @@
+:root {
+  --primary: #137fec;
+  --primary-hover: #1d4ed8;
+  --bg-page: #f6f7f8;
+  --bg-surface: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --success: #10b981;
+  --error: #ef4444;
+  --radius-md: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+[data-theme='dark'] {
+  --bg-page: #101922;
+  --bg-surface: #1e293b;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: #334155;
+}

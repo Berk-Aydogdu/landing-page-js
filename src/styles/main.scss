@@ -1,0 +1,41 @@
+@use 'variables'; 
+@use 'mixins';
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden; 
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1200px; 
+  margin: 0 auto;    
+  padding: 0 1.5rem; 
+}
+
+/* Arka Plan Deseni */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(to bottom, transparent, 5%, white, 95%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, 5%, white, 95%, transparent);
+  opacity: 0.4;
+  [data-theme='dark'] & { opacity: 0.15; }
+}
+
+
+.btn {
+  transition: transform 0.2s, box-shadow 0.2s;
+  &:active { transform: scale(0.98); }
+}
+.btn--primary:hover { background-color: var(--primary-hover) !important; }
+.btn--outline:hover { background-color: var(--bg-page) !important; }

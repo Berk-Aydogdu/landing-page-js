@@ -1,0 +1,74 @@
+@use '../styles/mixins' as *;
+
+.pricing {
+  padding: 6rem 0;
+  overflow-x: hidden;
+
+  &__header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  &__cards {
+    display: flex;
+    gap: 1.5rem;
+    
+    // --- MOBİL (Scroll Snap) ---
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 2rem;
+    
+    // Scrollbar'ı gizle
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+
+    // --- MASAÜSTÜ (Grid/Flex) ---
+    @include lg {
+      justify-content: center; // Ortala
+      flex-wrap: wrap; // Sığmazsa aşağı at
+      overflow-x: visible; // Scroll'u kapat
+      padding-bottom: 0;
+    }
+  }
+
+  &__card {
+    flex: 0 0 85vw; // Mobilde ekranın %85'ini kapla
+    min-width: 280px;
+    max-width: 380px;
+    scroll-snap-align: center; // Ortaya hizala
+    background-color: var(--bg-surface);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+
+    @include lg {
+      flex: 1 1 300px; // Masaüstünde esnek genişlik
+    }
+
+    &--popular {
+      border: 2px solid var(--primary);
+      box-shadow: 0 20px 40px -10px rgba(19, 127, 236, 0.15);
+      
+      @include lg {
+        transform: scale(1.05); // Hafif büyüt
+        z-index: 1;
+      }
+    }
+  }
+
+  .popular-badge {
+    position: absolute;
+    top: -1px;
+    right: 2rem;
+    background-color: var(--primary);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    border-radius: 0 0 0.5rem 0.5rem;
+  }
+}
