@@ -2,7 +2,7 @@
 
 Bu proje, modern web teknolojileri kullanılarak geliştirilmiş, yüksek performanslı ve erişilebilir bir ürün tanıtım sayfasıdır. Harici bir UI kütüphanesi kullanılmadan, tamamen özel (custom) bileşenler ve SCSS mimarisi ile inşa edilmiştir.
 
-**Canlı Demo:** [Vercel/Netlify Linki]
+**Canlı Demo:** [landing-page-beryl-xi-52.vercel.app]
 
 ## Özellikler
 
